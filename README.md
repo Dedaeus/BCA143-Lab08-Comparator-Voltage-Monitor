@@ -1,4 +1,4 @@
-<img width="1920" height="1020" alt="Screenshot 2026-05-26 210901" src="https://github.com/user-attachments/assets/f05014f1-a23a-48b6-ad9a-3f7fbea93458" /><h1>BCA143 Laboratory Activity 8</h1>
+<h1>BCA143 Laboratory Activity 8</h1>
 <h2>Comparator Laboratory Exercise: Voltage Monitor</h2>
 
 <p>
