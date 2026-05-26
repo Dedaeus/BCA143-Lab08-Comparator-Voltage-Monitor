@@ -108,7 +108,7 @@
   divider, with their middle node (→ PA2) sitting at about 1.65 V.
 </p>
 <p align="center">
-  <img rc="https://github.com/user-attachments/assets/d07521c9-4970-49fd-9e12-b98cd04513b3" alt="Potentiometer and reference divider close-up" width="400"/>
+  <img src="https://github.com/user-attachments/assets/d07521c9-4970-49fd-9e12-b98cd04513b3" alt="Potentiometer and reference divider close-up" width="400"/>
 </p>
 
 <h3>9. Final Result</h3>
